@@ -2,18 +2,19 @@
 
 Páginas HTML
 ---
-festival  
+festival  midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf
 poster  
-programação/backbone  
+programação/backbone  midia tatica/full-mtb.htm + midia tatica/Conteúdo/Kit/Programação.doc
 imagens  
-manifesto  
-N5M  
-viabilizadores  
+manifesto  midia tatica/manifesto.htm
+N5M  midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf
+viabilizadores  midia tatica/full-mtb.htm
 we do speak english  
-o que é mídia tática  
+o que é mídia tática  midia tatica/midiatatica.htm
 lista de discussão: compilação da lista em .txt (Cookbuquê)  
 
 outros links:  
+press release midia tatica/Conteúdo/Kit/pressrealease.doc
 artigos  
 outros sites  
 videos, audios etc
