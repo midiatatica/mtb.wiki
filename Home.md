@@ -3,7 +3,7 @@
 Páginas HTML
 ---
 festival -> midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf  
-poster  -> http://www.base-v.org/backup/imgs/extras/design/mtb/mtb6.htm (flyer do evento do pre-evento de abertura) + nao achei o do sid moreira :(  
+poster  -> http://www.base-v.org/backup/imgs/extras/design/mtb/mtb6.htm (flyer do evento do pre-evento de abertura) + poster sid moreira http://desarquivo.org/sites/default/files/midia_tatica.pdf    
 programação/backbone  -> midia tatica/full-mtb.htm + midia tatica/Conteúdo/Kit/Programação.doc  
 imagens -> midia tatica/fotos/  
 manifesto -> midia tatica/manifesto.htm  
@@ -15,6 +15,7 @@ lista de discussão: compilação da lista em .txt (Cookbuquê) ->
 
 Outros links
 ---  
+site antigo -> http://desarquivo.org/sites/default/files/midia_tatica.jpg  
 press release -> midia tatica/Conteúdo/Kit/pressrealease.doc  
 artigos ->  http://trabalhosujo.com.br/tag/midia-tatica-brasil/ (Mídia Tática Brasil, Richard Barbrook x John Perry Barlow (2003), Derek Holzer, do Next Five Minutes, O show de Britto Júnior no Mídia Tática Brasil, Al Giordano, do Narco News) +
 http://www.tacticalmediafiles.net/picture?pic=1880 (The Brazilian Context e Practices of resistance and enthusiasm in Brazil) + http://narconews.com/Issue29/article711.html (In the Shade)  
