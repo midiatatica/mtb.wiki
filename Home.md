@@ -13,7 +13,8 @@ we do speak english -> http://www.midiatatica.info/midiataticabrasil_2003_sp/
 o que é mídia tática -> midia tatica/midiatatica.htm  
 lista de discussão: compilação da lista em .txt (Cookbuquê) ->      
 
-outros links:  
+Outros links
+---  
 press release -> midia tatica/Conteúdo/Kit/pressrealease.doc  
 artigos ->  http://trabalhosujo.com.br/tag/midia-tatica-brasil/ (Mídia Tática Brasil, Richard Barbrook x John Perry Barlow (2003), Derek Holzer, do Next Five Minutes, O show de Britto Júnior no Mídia Tática Brasil, Al Giordano, do Narco News) +
 http://www.tacticalmediafiles.net/picture?pic=1880 (The Brazilian Context e Practices of resistance and enthusiasm in Brazil) + http://narconews.com/Issue29/article711.html (In the Shade)  
