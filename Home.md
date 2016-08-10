@@ -16,6 +16,7 @@ lista de discussão: compilação da lista em .txt (Cookbuquê) ->
 outros links:  
 press release -> midia tatica/Conteúdo/Kit/pressrealease.doc  
 artigos ->  http://trabalhosujo.com.br/tag/midia-tatica-brasil/ (Mídia Tática Brasil, Richard Barbrook x John Perry Barlow (2003), Derek Holzer, do Next Five Minutes, O show de Britto Júnior no Mídia Tática Brasil, Al Giordano, do Narco News)
+teses -> http://www.ppgcs.ufba.br/site/db/trabalhos/2532013094645.pdf + http://www.aligattor.com.br/cdromparacongresso/resumos/R0688-2.pdf
 outros sites ->  MTB no SESC http://www2.sescsp.org.br/sesc/hotsites/midia_tatica/ + Mídia Tática no Wikipedia https://pt.wikipedia.org/wiki/M%C3%ADdia_t%C3%A1tica
 videos, audios etc -> Abertura MTB - 1 - YouTube http://www.youtube.com/watch?v=UhGLFaE9jjE + Barraco da Globo http://prod.midiaindependente.org/pt/blue/2003/03/249719.shtml
 + [SP] Bicicletada no Mídia Tática http://prod.midiaindependente.org/pt/blue/2003/03/250049.shtml + [SP] Delegado no Mídia Tática http://prod.midiaindependente.org/pt/blue/2003/03/250008.shtml + [SP] Famosos em Passeata http://prod.midiaindependente.org/pt/blue/2003/05/255049.shtml + [SP] Polícia aparece no Mídia Tática http://prod.midiaindependente.org/pt/blue/2003/03/249903.shtml + [SP] Velhinha Indignada http://prod.midiaindependente.org/pt/blue/2003/03/249856.shtml + [SP] Vídeo Sid Moreira http://prod.midiaindependente.org/pt/blue/2003/03/249733.shtml
