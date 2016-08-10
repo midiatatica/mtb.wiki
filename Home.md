@@ -5,7 +5,7 @@ Páginas HTML
 festival  midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf
 poster  
 programação/backbone  midia tatica/full-mtb.htm + midia tatica/Conteúdo/Kit/Programação.doc
-imagens  
+imagens  midia tatica/fotos/
 manifesto  midia tatica/manifesto.htm
 N5M  midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf
 viabilizadores  midia tatica/full-mtb.htm
