@@ -3,7 +3,7 @@
 Páginas HTML
 ---
 festival -> midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf  
-poster  -> nao achei :(  
+poster  -> http://www.base-v.org/backup/imgs/extras/design/mtb/mtb6.htm (flyer do evento do pre-evento de abertura) + nao achei o do sid moreira :(  
 programação/backbone  -> midia tatica/full-mtb.htm + midia tatica/Conteúdo/Kit/Programação.doc  
 imagens -> midia tatica/fotos/  
 manifesto -> midia tatica/manifesto.htm  
@@ -15,7 +15,8 @@ lista de discussão: compilação da lista em .txt (Cookbuquê) ->
 
 outros links:  
 press release -> midia tatica/Conteúdo/Kit/pressrealease.doc  
-artigos ->  http://trabalhosujo.com.br/tag/midia-tatica-brasil/ (Mídia Tática Brasil, Richard Barbrook x John Perry Barlow (2003), Derek Holzer, do Next Five Minutes, O show de Britto Júnior no Mídia Tática Brasil, Al Giordano, do Narco News)
+artigos ->  http://trabalhosujo.com.br/tag/midia-tatica-brasil/ (Mídia Tática Brasil, Richard Barbrook x John Perry Barlow (2003), Derek Holzer, do Next Five Minutes, O show de Britto Júnior no Mídia Tática Brasil, Al Giordano, do Narco News) +
+http://www.tacticalmediafiles.net/picture?pic=1880 (The Brazilian Context e Practices of resistance and enthusiasm in Brazil) + http://narconews.com/Issue29/article711.html (In the Shade)  
 teses -> http://www.ppgcs.ufba.br/site/db/trabalhos/2532013094645.pdf + http://www.aligattor.com.br/cdromparacongresso/resumos/R0688-2.pdf
 outros sites ->  MTB no SESC http://www2.sescsp.org.br/sesc/hotsites/midia_tatica/ + Mídia Tática no Wikipedia https://pt.wikipedia.org/wiki/M%C3%ADdia_t%C3%A1tica
 videos, audios etc -> Abertura MTB - 1 - YouTube http://www.youtube.com/watch?v=UhGLFaE9jjE + Barraco da Globo http://prod.midiaindependente.org/pt/blue/2003/03/249719.shtml
