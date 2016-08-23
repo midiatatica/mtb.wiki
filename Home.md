@@ -1,6 +1,6 @@
 ![](http://www.midiatatica.info/midiataticabrasil_2003_sp/imgs_MTB/logo_e_barco.gif)
 
-+ Páginas HTML
+Páginas HTML
 ---
 festival -> midia tatica/full-mtb.htm + midia tatica/Conteúdo/MidiaTaticaBrasil.rtf  
 poster  -> http://www.base-v.org/backup/imgs/extras/design/mtb/mtb6.htm (flyer do evento do pre-evento de abertura) + poster sid moreira http://desarquivo.org/sites/default/files/midia_tatica.pdf    
